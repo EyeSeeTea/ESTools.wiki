@@ -1,16 +1,20 @@
-Website: http://supervisord.org/
+[Supervisord](http://supervisord.org/)is an open source process management system. Processes that crash for any reason are restarted. 
+
+# Setup
+
+Setup for EC2 Amazon Linux: https://gist.github.com/hilios/b4974ad4b7771571705e6d0830c67119
 
 # Main configuration file: 
   
-  File `/etc/supervisord.conf`. 
+File `/etc/supervisord.conf`. 
 
-  Full configuration example: https://gist.github.com/tsabat/1528270
+Full configuration example: https://gist.github.com/tsabat/1528270
 
-  Reload after change of configuration `sudo service supervisord reload`.
+Reload after configuration changes: `$ sudo service supervisord reload`.
 
 # Services configuration: 
 
-  Files `/etc/supervisord.d/*.ini`
+Write files `/etc/supervisord.d/*.ini`
 
 # Get list of available services:
 
