@@ -1,4 +1,4 @@
-[Supervisord](http://supervisord.org/)is an open source process management system. Processes that crash for any reason are restarted. 
+[Supervisord](http://supervisord.org/) is an open source process management system. Processes that crash for any reason are restarted. 
 
 # Setup
 
@@ -10,11 +10,13 @@ File `/etc/supervisord.conf`.
 
 Full configuration example: https://gist.github.com/tsabat/1528270
 
-Reload after configuration changes: `$ sudo service supervisord reload`.
+Reload after configuration changes: 
+
+`$ sudo service supervisord reload`.
 
 # Services configuration: 
 
-Write files `/etc/supervisord.d/*.ini`
+Write files as `/etc/supervisord.d/*.ini`
 
 # Get list of available services:
 
