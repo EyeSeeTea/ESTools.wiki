@@ -1,4 +1,4 @@
-Install Apache, mysql and php:
+Install the dependencies:
 
 ```
 $ yum install httpd mysql-server php php-mysql
@@ -6,7 +6,7 @@ $ service httpd start
 $ service mysql start
 ```
 
-Make sure services are started on boot:
+Make sure the services are started on boot:
 
 ```
 $ sudo chkconfig mysqld on
@@ -14,7 +14,7 @@ $ sudo chkconfig httpd on
 $ sudo chkconfig --list | grep "mysqld\|httpd"
 ```
 
-Create database:
+Create and secure the database:
 
 ```
 $ mysqladmin -uroot create blog
@@ -37,10 +37,10 @@ $ sudo tar -xzvf latest.tar.gz
 $ sudo mv wordpress blog
 $ cd blog
 $ sudo mv wp-config-sample.php wp-config.php
-$ sudo vi wp-config.php
+$ sudo chown -R apache:apache /var/www/html/blog/
 ```
 
-Edit `wp-config.php` with the credentials:
+Edit `/var/www/html/blog/wp-config.php` with the credentials:
 
 ```
 define('DB_NAME', 'blog');
