@@ -12,11 +12,13 @@ Full configuration example: https://gist.github.com/tsabat/1528270
 
 Reload after configuration changes: 
 
-`$ sudo service supervisord reload`.
+```
+$ sudo service supervisord reload
+```
 
 # Services configuration: 
 
-Write files as `/etc/supervisord.d/*.ini`
+Write configuration files in `/etc/supervisord.d/` with `ini` extension.
 
 # Get list of available services:
 
