@@ -50,3 +50,20 @@ define('DB_HOST', 'localhost');
 ```
 
 Reload apache (` $ sudo service httpd reload`) and the blog should be now accesible at `http://ec2-host/blog`.
+
+If you want to configure permalink in your blog, you will need to go to /etc/httpd/conf then open http.conf by running sudo vi httpd.conf and then change "AllowOverride" to:
+```
+<Directory />
+    Options FollowSymLinks
+    AllowOverride All
+</Directory>
+```
+You may also need to change AllowOverride All here:
+```
+# AllowOverride controls what directives may be placed in .htaccess files.
+# It can be "All", "None", or any combination of the keywords:
+#   Options FileInfo AuthConfig Limit
+#
+    AllowOverride All
+```
+Then you need to change the configuration on wordpress (Settings > Permalink) and restart httpd and it is done.
