@@ -2,6 +2,17 @@
 
 - JMeter: http://jmeter.apache.org/download_jmeter.cgi
 - PerfMon: https://jmeter-plugins.org/wiki/PerfMon/
+- ServerAgent: https://github.com/undera/perfmon-agent/blob/master/README.md
+
+Install ServerAgent in the machine hosting the DHIS2 server and create a link between the testing machine and the server through SSH:
+
+```
+$ ssh -L 4444:localhost:4444 DHIS2_SERVER
+```
+
+Install server agent scripts in DHIS2 server (/usr/local/bin):
+
+https://github.com/EyeSeeTea/ESTools/tree/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/server-agent-scripts
 
 # Run tests
 
