@@ -3,6 +3,7 @@
 - JMeter: http://jmeter.apache.org/download_jmeter.cgi
 - PerfMon: https://jmeter-plugins.org/wiki/PerfMon/
 - ServerAgent: https://github.com/undera/perfmon-agent/blob/master/README.md
+- Command-Line Graph Plotting Tool: https://jmeter-plugins.org/?search=jpgc-cmd
 
 Install ServerAgent in the machine hosting the DHIS2 server and create a link between the testing machine and the server through SSH:
 
