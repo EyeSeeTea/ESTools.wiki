@@ -34,3 +34,29 @@ $ bash run-jmeter-test.sh "android-previous2,android-previous1,android-current" 
 - InitialSyncController: Initial sync performed at app startup.
 - UsageController: Get a report table, add an interpretation, add a dashboard, add two items to new created dashboard.
 
+Notes: 
+
+- 85% and 97% success rate is the base success rate, there are some requests that failed because of some other reason (bad ID, whatever), not load errors.
+- Perfmon graphs for _users = 35_.
+
+### android-previous2
+
+https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-previous2-elapsed.png?raw=true
+
+https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-previous2-users35-perfmon.png?raw=true
+
+### android-previous1
+
+https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-current-previous1.png?raw=true
+
+https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-previous1-users35-perfmon.png?raw=true
+
+
+### android-current
+
+https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-current-elapsed.png?raw=true
+
+https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-current-users35-perfmon.png?raw=true
+
+
+
