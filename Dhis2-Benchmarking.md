@@ -113,19 +113,19 @@ Notes:
 
 [[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-previous2-elapsed.png]]
 
-<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-previous2-users25-perfmon.png" width="480" >
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-previous2-users35-perfmon.png" width="480" >
 
 ### 2.26
 
 [[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-previous1-elapsed.png]]
 
-<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-previous1-users25-perfmon.png" width="480" >
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-previous1-users35-perfmon.png" width="480" >
 
 ### 2.27
 
 [[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-current-elapsed.png]]
 
-<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-current-users25-perfmon.png" width="480" >
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-current-users35-perfmon.png" width="480" >
 
 
 
@@ -144,7 +144,7 @@ Notes:
 
 [[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-previous2-elapsed.png]]
 
-<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-previous2-users25-perfmon.png" width="480" >
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-previous2-users35-perfmon.png" width="480" >
 
 ### 2.26
 
