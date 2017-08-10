@@ -38,6 +38,7 @@ Notes:
 
 - 85% and 97% success rate is the base success rate, there are some requests that failed because of some other reason (bad ID, whatever), not load errors.
 - Perfmon graphs for _users = 35_.
+- Dhis2 hangs for _users >= 40_.
 
 ### android-previous2
 
