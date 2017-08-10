@@ -49,7 +49,7 @@ Notes:
 
 - Tags in graphs show the success rate of requests. Note that, in this case, 85% and 97% success rates are the base success rate, there are some requests that failed because of some other reason (bad ID, whatever), not load errors.
 - Perfmon graphs for _users = 35_.
-- Dhis2 hangs for _users >= 40_.
+- DHIS2 server hangs for _users >= 40_.
 
 ### 2.25
 
@@ -107,7 +107,7 @@ ab: https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/b
 
 Notes: 
 
-- Dhis2 server hangs for > 40 concurrent users.
+- DHIS2 server hangs for _users >= 40.
 
 ### 2.25
 
@@ -138,7 +138,7 @@ ab: https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/b
 
 Notes: 
 
-
+- DHIS2 server hangs for _users >= 40_.
 
 ### 2.25
 
@@ -150,10 +150,10 @@ Notes:
 
 [[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-previous1-elapsed.png]]
 
-<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-previous1-users25-perfmon.png" width="480" >
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-previous1-users35-perfmon.png" width="480" >
 
 ### 2.27
 
 [[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-current-elapsed.png]]
 
-<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-current-users25-perfmon.png" width="480" >
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-current-users35-perfmon.png" width="480" >
