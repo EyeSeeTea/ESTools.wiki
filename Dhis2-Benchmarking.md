@@ -51,19 +51,19 @@ Notes:
 - Perfmon graphs for _users = 35_.
 - Dhis2 hangs for _users >= 40_.
 
-### android-previous2
+### 2.25
 
 [[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-previous2-elapsed.png]]
 
 <img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-previous2-users35-perfmon.png" width="480" >
 
-### android-previous1
+### 2.26
 
 [[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-previous1-elapsed.png]]
 
 <img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-previous1-users35-perfmon.png" width="480" >
 
-### android-current
+### 2.27
 
 [[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-current-elapsed.png]]
 
