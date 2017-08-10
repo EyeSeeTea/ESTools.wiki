@@ -24,7 +24,7 @@ $ ssh -L 4444:localhost:4444 DHIS2_SERVER
 
 ### Ab tests
 
-https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/ab/results/dhis2-android-dashboard-results-sorted-concurrency10.txt
+https://github.com/EyeSeeTea/ESTools/tree/feature/dhis2-benchmarking/DHIS2/benchmarking/ab
 
 ### JMeter tests
 
