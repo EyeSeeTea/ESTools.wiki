@@ -68,3 +68,92 @@ Notes:
 [[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-current-elapsed.png]]
 
 <img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-dashboard/android-current-users35-perfmon.png" width="480" >
+
+### Dhis2AndroidDataCapture
+
+ab: https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/ab/results/dhis2-android-datacapture-results-sorted-concurrency10.txt
+
+- InitialSyncController: Initial sync performed at app startup.
+- UsageController: Send 1 form.
+
+Notes: 
+
+- Dhis2 server does not hang for < 1000 users.
+
+### 2.25
+
+[[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-datacapture/android-previous2-elapsed.png]]
+
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-datacapture/android-previous2-users25-perfmon.png" width="480" >
+
+### 2.26
+
+[[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-datacapture/android-previous1-elapsed.png]]
+
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-datacapture/android-previous1-users25-perfmon.png" width="480" >
+
+### 2.27
+
+[[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-datacapture/android-current-elapsed.png]]
+
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-datacapture/android-current-users25-perfmon.png" width="480" >
+
+### Dhis2AndroidTrackerCapture
+
+ab: https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/ab/results/dhis2-android-trackercapture-results-sorted-concurrency10.txt
+
+- InitialSyncController: Initial sync performed at app startup.
+- UsageController: Send 1 form.
+
+Notes: 
+
+- Dhis2 server hangs for > 40 concurrent users.
+
+### 2.25
+
+[[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-previous2-elapsed.png]]
+
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-previous2-users25-perfmon.png" width="480" >
+
+### 2.26
+
+[[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-previous1-elapsed.png]]
+
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-previous1-users25-perfmon.png" width="480" >
+
+### 2.27
+
+[[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-current-elapsed.png]]
+
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-trackercapture/android-current-users25-perfmon.png" width="480" >
+
+
+
+### Dhis2AndroidEventCapture
+
+ab: https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/ab/results/dhis2-android-eventcapture-results-sorted-concurrency10.txt
+
+- InitialSyncController: Initial sync performed at app startup.
+- UsageController: Send 4 events
+
+Notes: 
+
+
+
+### 2.25
+
+[[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-previous2-elapsed.png]]
+
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-previous2-users25-perfmon.png" width="480" >
+
+### 2.26
+
+[[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-previous1-elapsed.png]]
+
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-previous1-users25-perfmon.png" width="480" >
+
+### 2.27
+
+[[https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-current-elapsed.png]]
+
+<img src="https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/benchmarking/jmeter/dhis2-android-eventcapture/android-current-users25-perfmon.png" width="480" >
