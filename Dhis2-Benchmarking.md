@@ -6,6 +6,8 @@ In the client:
 - JMeter Plugins Manager: https://jmeter-plugins.org/wiki/PluginsManager/
 - Plugin _jpgc standard set_ using the plugins manager.
 
+Use the HTTP script recorder proxy to save automatically the requests for each scenario.
+
 In the server:
 
 - ServerAgent: https://github.com/undera/perfmon-agent/blob/master/README.md
@@ -36,7 +38,7 @@ $ bash run-jmeter-test.sh "android-previous2,android-previous1,android-current" 
 
 Notes: 
 
-- 85% and 97% success rate is the base success rate, there are some requests that failed because of some other reason (bad ID, whatever), not load errors.
+- Tags in graphs show the success rate of requests. Note that, in this case, 85% and 97% success rates are the base success rate, there are some requests that failed because of some other reason (bad ID, whatever), not load errors.
 - Perfmon graphs for _users = 35_.
 - Dhis2 hangs for _users >= 40_.
 
