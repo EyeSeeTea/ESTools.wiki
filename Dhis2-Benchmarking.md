@@ -48,8 +48,11 @@ ab: https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/b
 Notes: 
 
 - Tags in graphs show the success rate of requests. Note that, in this case, 85% and 97% success rates are the base success rate, there are some requests that failed because of some other reason (bad ID, whatever), not load errors.
-- Perfmon graphs for _users = 35_.
-- DHIS2 server hangs for _users >= 40_.
+- Perfmon graphs shown for _users = 35_.
+- Performance is similar across dhis2 versions (2.25, 2.26, 2.27).
+- Consistently with the `ab` results, the DHIS2 servers hang for >= 40 simultaneous users. An increase in memory (double heap: `-Xmx4096`)has the same behavior.
+- An increase on CPU should reduce roughly proportionally the mean times, but more tests on real scenarios should be made.
+- How many users can the instance manage? Before reaching the 40-user limit, the responses times are already quite high. For example, 25 users take ~600secs/10 minutes by user. An upper-limit of 10-15 users seems reasonable.
 
 ### 2.25
 
@@ -79,6 +82,8 @@ ab: https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/b
 Notes: 
 
 - Dhis2 server does not hang for < 1000 users.
+- Performance is similar across dhis2 versions (2.25, 2.26, 2.27), slightly better for 2.27.
+- How many users can the instance manage? This app loads less the server than dashboards, but the responses time for > 50 users are already quite high (75secs for initial sync).
 
 ### 2.25
 
@@ -107,7 +112,7 @@ ab: https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/b
 
 Notes: 
 
-- DHIS2 server hangs for _users >= 40.
+- Load performance very similar to Dhis2AndroidDashboard.
 
 ### 2.25
 
@@ -138,7 +143,7 @@ ab: https://github.com/EyeSeeTea/ESTools/blob/feature/dhis2-benchmarking/DHIS2/b
 
 Notes: 
 
-- DHIS2 server hangs for _users >= 40_.
+- Load performance very similar to Dhis2AndroidDashboard
 
 ### 2.25
 
