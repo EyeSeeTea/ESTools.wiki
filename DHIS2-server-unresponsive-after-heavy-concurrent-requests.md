@@ -42,4 +42,5 @@ idle in transaction: 40
 _Maybe_ relevant:
 
 https://stackoverflow.com/questions/32255557/postgresql-hang-forever-on-serializable-transaction
+
 https://dba.stackexchange.com/questions/118922/select-1-idle-in-transaction
