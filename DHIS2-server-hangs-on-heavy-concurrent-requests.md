@@ -3,7 +3,8 @@
 The problem appears when a lot of concurrent requests hit an endpoint which stresses the database. For example, this `ab` command hangs the `android-previous1` instance in `play.dhis.org` (50 concurrent requests):
 
 ```
-$ ab -q -s 9999 -A admin:district -n 50 -c 50 -m GET https://play.dhis2.org/android-previous1/api/reportTables/xIWpSo5jjT1/data.html
+$ ab -q -s 9999 -A admin:district -n 50 -c 50 -m GET \
+  https://play.dhis2.org/android-previous1/api/reportTables/xIWpSo5jjT1/data.html
 ```
 
 # Preliminary analysis
@@ -19,7 +20,8 @@ Testing snippet:
 watch -n0.5 '
   echo -n "pg_locks: "
   echo "select * from pg_locks;" | sudo -u postgres psql -t previous1  | grep "." | wc -l
-  echo -n "idle in transaction: "; ps awx | grep "[i]dle in transaction" | wc -l
+  echo -n "idle in transaction: "
+  ps awx | grep "[i]dle in transaction" | wc -l
 '
 ```
 
